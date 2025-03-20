@@ -26,3 +26,10 @@ If you suspect you got one of the credentials incorrect or you need to update th
 
 For more advanced configurations, the credentials can be provided to the application in several additional ways.
 
+## Environment File
+
+[[Credentials Environment File]]]
+
+## Custom Credential file
+
+[[Custom Credentials file]]
