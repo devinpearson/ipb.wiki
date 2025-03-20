@@ -8,3 +8,4 @@ It has taken inspiration from CLI apps like Wrangler to deploy code into a lambd
 
 This wiki will grow as the functionality expands.
 
+for configuration see [[Credentials]]
